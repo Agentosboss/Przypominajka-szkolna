@@ -1,1 +1,2 @@
 # Przypominajka-szkolna
+ss
